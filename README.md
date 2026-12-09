@@ -79,3 +79,12 @@ An advanced desktop AI assistant that I am developing.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00F7FF&height=100&section=footer" width="100%" />
 
 </div>
+
+## 🐍 GitHub Contribution Snake
+
+<div align="center">
+
+![GitHub Snake Animation](https://raw.githubusercontent.com/daniyal-afk/daniyal-afk/output/github-contribution-grid-snake.svg)
+
+</div>
+
